@@ -1,0 +1,8 @@
+{
+  "name": "Öğretmen Nerede?",
+  "description": "Okul ziyaretlerinde velilerin öğretmenlerin anlık ders ve nöbet konumlarını hızlıca öğrenebileceği bilgilendirme sistemi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
